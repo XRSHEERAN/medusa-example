@@ -4,6 +4,7 @@ services:
       context: nextjs-starter-medusa
       args:
         - NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY=pk_test_123
+        - NEXT_PUBLIC_META_PIXEL_ID=686368660695203
     ports:
       - 8000:8000
     extra_hosts:
