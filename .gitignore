@@ -55,6 +55,7 @@ Temporary Items
 
 # End of https://www.toptal.com/developers/gitignore/api/macos,visualstudiocode
 
-# Ignore Medusa starter default environment variables
+# Environment variables (templates are committed)
 .env*
-medusa-starter-default
+!.env.template
+!**/.env.template
